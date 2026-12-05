@@ -1,0 +1,13 @@
+streamlit>=1.28.0
+groq>=0.4.0
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-groq>=0.1.0
+langchain-chroma>=1.0.0
+sentence-transformers>=2.2.0
+rank-bm25>=0.2.2
+pypdf>=3.0.0
+python-docx>=0.8.11
+python-dotenv>=1.0.0
+numpy>=1.24.0
+pandas>=2.0.0
